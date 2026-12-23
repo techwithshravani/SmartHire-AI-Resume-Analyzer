@@ -1,0 +1,23 @@
+# Personal resumes and candidate data
+Resume/
+Dataset/Uploaded_Resumes/
+
+# Backup files
+*_backup.py
+*.bak
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+venv/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+App/app_backup.py.py
+Outputs/*.csv
