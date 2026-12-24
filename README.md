@@ -85,3 +85,13 @@ SmartHire is an educational and decision-support prototype. Its matching scores 
 The objective of SmartHire is to demonstrate practical applications of Python, text processing, machine learning techniques and interactive application development in recruitment-related resume analysis.
 
 **Developed as a Data Science portfolio project.**
+
+---
+
+## Application Screenshots
+
+### 1. Resume Upload and Job Description
+![Resume Upload Page](Screenshots/Resume_Upload_Page.png)
+
+### 2. Resume Analysis Results
+![Resume Analysis Results](Screenshots/Resume_Analysis_Results.png)
